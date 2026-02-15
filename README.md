@@ -1,4 +1,4 @@
-# COOLPER
+# COOL-PER
 
 Analysis code for:
 
