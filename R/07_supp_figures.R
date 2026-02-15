@@ -24,7 +24,7 @@ fig_s2 = ggplot(waterfall_df, aes(x = factor(row_id), y = value, fill = type)) +
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s2.tif"),
        plot = fig_s2, width = 19.4, height = 15.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 
 # =============================================================================
@@ -100,7 +100,7 @@ fig_s3 = ggplot(df_stack, aes(x = variable, y = percentage, fill = component)) +
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s3.tif"),
        plot = fig_s3, width = 16.4, height = 18.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 
 # =============================================================================
@@ -147,7 +147,7 @@ fig_s4 = ggplot(df_symptom, aes(x = burden_group, y = EHRA_Improvement, fill = b
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s4.tif"),
        plot = fig_s4, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 
 # =============================================================================
@@ -270,6 +270,6 @@ fig_s5 = ggplot(score_long_sx, aes(x = Timepoint, y = Score, group = Measure, co
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s5.tif"),
        plot = fig_s5, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Supplementary figures S2-S5 saved.\n")

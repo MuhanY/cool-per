@@ -128,6 +128,6 @@ fig3 = pA | pB
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig3_hcru.tif"),
        plot = fig3, width = 38.4, height = 16.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 3 saved.\n")

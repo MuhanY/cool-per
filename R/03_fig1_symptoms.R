@@ -40,6 +40,6 @@ fig1 = ggplot(df_ehra, aes(x = ehra_change_cat, y = percentage, fill = ehra_chan
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig1_symptoms.tif"),
        plot = fig1, width = 19.4, height = 15.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 1 saved.\n")

@@ -68,7 +68,7 @@ fig2b = ggplot(score_long, aes(x = Timepoint, y = Score, group = Measure, color 
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig2b_pcsmcs.tif"),
        plot = fig2b, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 # =============================================================================
 # Panel A: Total SF-36 trajectory
@@ -124,6 +124,6 @@ fig2a = ggplot(score_long_total, aes(x = Timepoint, y = Score, group = Measure, 
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig2a_total.tif"),
        plot = fig2a, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 2 panels saved.\n")

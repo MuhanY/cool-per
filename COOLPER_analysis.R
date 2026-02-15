@@ -360,7 +360,7 @@ fig1 = ggplot(df_ehra, aes(x = ehra_change_cat, y = percentage, fill = ehra_chan
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig1_symptoms.tif"),
        plot = fig1, width = 19.4, height = 15.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 1 saved.\n")
 
@@ -429,7 +429,7 @@ fig2b = ggplot(score_long, aes(x = Timepoint, y = Score, group = Measure, color 
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig2b_pcsmcs.tif"),
        plot = fig2b, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 # -- Panel A: Total SF-36 trajectory -------------------------------------------
 
@@ -481,7 +481,7 @@ fig2a = ggplot(score_long_total, aes(x = Timepoint, y = Score, group = Measure, 
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig2a_total.tif"),
        plot = fig2a, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 2 panels saved.\n")
 
@@ -603,7 +603,7 @@ fig3 = pA | pB
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig3_hcru.tif"),
        plot = fig3, width = 38.4, height = 16.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Figure 3 saved.\n")
 
@@ -728,7 +728,7 @@ fig_s2 = ggplot(waterfall_df, aes(x = factor(row_id), y = value, fill = type)) +
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s2.tif"),
        plot = fig_s2, width = 19.4, height = 15.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 # -- Figure S3: Stacked intervention + hospitalization by burden ---------------
 
@@ -799,7 +799,7 @@ fig_s3 = ggplot(df_stack, aes(x = variable, y = percentage, fill = component)) +
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s3.tif"),
        plot = fig_s3, width = 16.4, height = 18.32, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 # -- Figure S4: Symptom improvement by AF subtype and burden -------------------
 
@@ -843,7 +843,7 @@ fig_s4 = ggplot(df_symptom, aes(x = burden_group, y = EHRA_Improvement, fill = b
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s4.tif"),
        plot = fig_s4, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 # -- Figure S5: Symptom improvement vs QoL (dual-axis triplet) ----------------
 
@@ -954,7 +954,7 @@ fig_s5 = ggplot(score_long_sx, aes(x = Timepoint, y = Score, group = Measure, co
 
 ggsave(file.path(OUTPUT_DIR, "figures", "fig_s5.tif"),
        plot = fig_s5, width = 15.4, height = 15.4, units = "cm",
-       device = "tiff", dpi = 600)
+       device = "tiff", dpi = 600, compression = "lzw")
 
 cat("Supplementary figures S2-S5 saved.\n")
 cat("All outputs generated.\n")
