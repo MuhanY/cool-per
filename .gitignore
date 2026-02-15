@@ -1,0 +1,17 @@
+# Data files (not shared via GitHub)
+*.sav
+*.xlsx
+*.csv
+!output/tables/*.csv
+
+# R workspace
+.RData
+.Rhistory
+.Rproj.user/
+
+# Output figures (large TIF files)
+output/figures/*.tif
+
+# OS files
+.DS_Store
+Thumbs.db
